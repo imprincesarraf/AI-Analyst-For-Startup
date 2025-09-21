@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# VSCode settings
+.vscode/
+
+# Environment files
+.env
+.env.*
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
+.streamlit/secrets.toml
+
+# PyCharm
+.idea/
+
+# Logs and debug
+*.log
+
+# pyproject.toml / poetry
+poetry.lock
+
+# Compiled C extensions
+*.so
+
+# Test coverage
+.coverage
+htmlcov/
+.cache/
+
+# Package distribution
+dist/
+build/
+*.egg-info/
